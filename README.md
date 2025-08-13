@@ -22,10 +22,9 @@ lib/
 ├── widgets/ # Reusable UI components
 ├── models/ # Expense data model
 
- Screenshots
-![WhatsApp Image 2025-08-13 at 18 31 48_bbc321ce](https://github.com/user-attachments/assets/096b6d3d-dfc1-48b2-93ea-8f50a9f134b7)
-![WhatsApp Image 2025-08-13 at 18 31 49_0adf001b](https://github.com/user-attachments/assets/56a99808-889c-43a8-960d-703050bd3af4)
-![WhatsApp Image 2025-08-13 at 18 31 50_60f3e00f](https://github.com/user-attachments/assets/707d2e10-ef93-4210-b97b-7f3fc1878350)
+<p float="left"> <img src="![WhatsApp Image 2025-08-13 at 18 31 48_80a05e76](https://github.com/user-attachments/assets/eb95c124-fc46-4ba3-b5ba-d720b4b7adb4)
+" alt="Light Mode" width="300"/> <img src="![WhatsApp Image 2025-08-13 at 18 31 49_e4fc588c](https://github.com/user-attachments/assets/62f49c71-7708-4cc2-94ef-15cde4e4c343)
+" alt="Dark Mode" width="300"/> </p>
 
 
 
